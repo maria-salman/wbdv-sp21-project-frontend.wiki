@@ -15,7 +15,7 @@ All requests accessed as HTTP request.  Returns XML or JSON response. All reques
 ## Search
 
 
-## Results
+## Summary Results
 
 
 ## Details
