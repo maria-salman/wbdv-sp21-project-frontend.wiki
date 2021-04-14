@@ -1,7 +1,7 @@
 Welcome to the wbdv-sp21-project-frontend wiki!
 
 
-### API Details
+## **API Details**
 
 Google Places API
 
