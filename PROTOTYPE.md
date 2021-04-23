@@ -18,18 +18,24 @@ This request has a single required parameter:
 q - Search for volumes that contain this text string. There are special keywords you can specify in the search terms to search in particular fields, such as:
 
 intitle: Returns results where the text following this keyword is found in the title.
+
 inauthor: Returns results where the text following this keyword is found in the author.
+
 inpublisher: Returns results where the text following this keyword is found in the publisher.
+
 subject: Returns results where the text following this keyword is listed in the category list of the volume.
+
 isbn: Returns results where the text following this keyword is the ISBN number.
+
 lccn: Returns results where the text following this keyword is the Library of Congress Control Number.
+
 oclc: Returns results where the text following this keyword is the Online Computer Library Center number.
 
 Here is an example of searching for Daniel Keyes' "Flowers for Algernon":
 
 GET https://www.googleapis.com/books/v1/volumes?q=flowers+inauthor:keyes&key=yourAPIKey
 
-Response
+**Response:**
 
 If the request succeeds, the server responds with a 200 OK HTTP status code and the volume results:
 
@@ -37,12 +43,18 @@ If the request succeeds, the server responds with a 200 OK HTTP status code and 
 
 {
  "kind": "books#volumes",
+
  "items": [
+
   {
    "kind": "books#volume",
+
    "id": "_ojXNuzgHRcC",
+
    "etag": "OTD2tB19qn4",
+
    "selfLink": "https://www.googleapis.com/books/v1/volumes/_ojXNuzgHRcC",
+
    "volumeInfo": {
     "title": "Flowers",
     "authors": [
