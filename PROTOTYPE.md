@@ -12,8 +12,11 @@ Performing a search:
 You can perform a volumes search by sending an HTTP GET request to the following URI:
 
 https://www.googleapis.com/books/v1/volumes?q=search+terms
+
 This request has a single required parameter:
+
 q - Search for volumes that contain this text string. There are special keywords you can specify in the search terms to search in particular fields, such as:
+
 intitle: Returns results where the text following this keyword is found in the title.
 inauthor: Returns results where the text following this keyword is found in the author.
 inpublisher: Returns results where the text following this keyword is found in the publisher.
@@ -23,9 +26,11 @@ lccn: Returns results where the text following this keyword is the Library of Co
 oclc: Returns results where the text following this keyword is the Online Computer Library Center number.
 
 Here is an example of searching for Daniel Keyes' "Flowers for Algernon":
+
 GET https://www.googleapis.com/books/v1/volumes?q=flowers+inauthor:keyes&key=yourAPIKey
 
 Response
+
 If the request succeeds, the server responds with a 200 OK HTTP status code and the volume results:
 
 200 OK
@@ -94,8 +99,11 @@ In response to search queries, Google Books allows users to view full pages from
 The four access levels used on Google Books are:
 
 Full view: Books in the public domain are available for "full view" and can be downloaded for free. In-print books acquired through the Partner Program are also available for full view if the publisher has given permission, although this is rare.
+
 Preview: For in-print books where permission has been granted, the number of viewable pages is limited to a "preview" set by a variety of access restrictions and security measures, some based on user-tracking. Usually, the publisher can set the percentage of the book available for preview. Users are restricted from copying, downloading, or printing book previews. A watermark reading "Copyrighted material" appears at the bottom of pages. All books acquired through the Partner Program are available for preview.
+
 Snippet view: A "snippet view" – two to three lines of text surrounding the queried search term – is displayed in cases where Google does not have the permission of the copyright owner to display a preview. This could be because Google cannot identify the owner or the owner declined permission. If a search term appears many times in a book, Google displays no more than three snippets, thus preventing the user from viewing too much of the book. Also, Google does not display any snippets for certain reference books, such as dictionaries, where the display of even snippets can harm the market for the work. Google maintains that no permission is required under copyright law to display the snippet view.
+
 No preview: Google also displays search results for books that have not been digitized. As these books have not been scanned, their text is not searchable and only the metadata such as the title, author, publisher, number of pages, ISBN, subject and copyright information, and in some cases, a table of contents and book summary is available. In effect, this is similar to an online library card catalog.
 
 
